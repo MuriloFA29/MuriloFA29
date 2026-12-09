@@ -27,7 +27,7 @@ Desenvolvedor de Software e graduando em **Ciência da Computação**, com foco 
 - **[Processador Distribuído de Apostas e Ledger Financeiro](https://github.com/MuriloFA29/Technical-Challenge---Distributed-Wagering-Processor)** — Arquitetura orientada a eventos com processamento assíncrono via **AWS SQS FIFO**, garantia de idempotência, controle de concorrência, **NestJS**, **PostgreSQL (MikroORM)** e **Docker**.
 - **[Arquitetura Transformer Seq2Seq (From Scratch)](https://github.com/MuriloFA29/transformer-from-scratch-pytorch)** — Implementação completa do paper *Attention Is All You Need* em **PyTorch puro** (sem abstrações de alto nível), com Multi-Head Self-Attention e Positional Encoding aplicados à tradução PT-EN.
 - **[Integração de IA com Spring Boot](https://github.com/MuriloFA29/spring-boot-ai)** — API back-end desacoplada em **Java (Spring Boot)** para orquestração e consumo de modelos de Inteligência Artificial com tratamento padronizado de exceções.
-- **[SysLink – Utilitário de Migração NTFS](https://github.com/MProgramCorp/SysLink)** — Ferramenta desktop nativa em **C++20, DirectX 11 e Win32 API** para migração atômica de diretórios e auditoria de junções/links simbólicos NTFS com 0% de uso de CPU em repouso.
+- **[SysLink – Utilitário de Migração NTFS (Closed-Source)](https://github.com/MProgramCorp/SysLink)** — Ferramenta desktop nativa em **C++20, DirectX 11 e Win32 API** para migração atômica de diretórios e auditoria de junções/links simbólicos NTFS com 0% de uso de CPU em repouso.
 
 ---
 
